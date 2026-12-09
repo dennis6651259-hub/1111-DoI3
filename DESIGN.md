@@ -10,6 +10,13 @@
 
 AI 負責意圖、欄位與工具選擇。工具查找食藥署資料、本地配方與 USDA，計算 kcal、蛋白質、脂肪及碳水。營養規則依國健署餐盤和 Mifflin–St Jeor，針對風險情境降級。輸出保留可食比例、估算範圍及來源版本。
 
+## Deep Learning Success Path
+
+- **P9 – Reasoning & Agentic AI（主要路徑）**：以 Planner、工具調用、限輪澄清、資料驗證與安全決策完成領域任務。
+- **P7 – Foundation Models & LLMs（底層支撐）**：既有 LLM 負責意圖與結構化餐點解析，非新模型訓練。
+
+本次新增 [P9/P7 apply 原型](prototype/README.md)，以合成固定資料驗證工具分工與澄清流程。真實營養資料、LLM 端點及完整驗收仍待完成。
+
 ## 工作流與實作對照
 
 - [proposal.md](openspec/changes/diet-sense-meal-logging/proposal.md) 說明動機及四項能力。

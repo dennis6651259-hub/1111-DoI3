@@ -8,6 +8,13 @@ PPT網站 : https://dennis6651259-hub.github.io/1111-DoI3/slides/
 DietSense 是 DIC3 的 OpenSpec 提案重構專案。它針對臺式外食難以記錄份量、加料與剩食的問題，設計一個能用繁體中文理解餐點、查找營養資料並產生可修正紀錄的 AI Agent。
 
 
+## Deep Learning Success Path
+
+- **P9 – Reasoning & Agentic AI（主要路徑）**：以 Planner、工具調用、限輪澄清、資料驗證與安全決策完成領域任務。
+- **P7 – Foundation Models & LLMs（底層支撐）**：既有 LLM 負責意圖與結構化餐點解析，非新模型訓練。
+
+本次新增 [P9/P7 apply 原型](prototype/README.md)，以合成固定資料驗證工具分工與澄清流程。真實營養資料、LLM 端點及完整驗收仍待完成。
+
 ## 使用情境
 
 > 我吃了一碗牛肉麵，加一顆蛋，湯喝了一半。
